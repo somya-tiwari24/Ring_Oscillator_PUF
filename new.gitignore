@@ -1,0 +1,39 @@
+# Vivado generated files
+.Xil/
+*.cache/
+*.data/
+*.gen/
+*.runs/
+*.srcs/sources_1/bd/*/hdl/*_ooc.vhd
+*.srcs/sources_1/bd/*/ip/*/*.xci
+*.srcs/sources_1/bd/*/ip/*/*.html
+*.srcs/sources_1/bd/*/ip/*/*.zip
+*.srcs/sources_1/bd/*/ip/*/simulation/
+*.srcs/sources_1/bd/*/ip/*/synth/
+*.srcs/sources_1/bd/*/ui/
+*.jou
+*.log
+*.str
+webtalk*.html
+webtalk*.xml
+vivado*.backup.zip
+vivado*.log
+vivado*.str
+xelab*.log
+xelab*.pb
+xsim*.log
+xsim*.pb
+
+# Bitstream and hardware definition files
+*.bit
+*.bin
+*.bmm
+*.ltx
+*.mcs
+*.prm
+*.sysdef
+
+# SDK related files
+.sdk/
+SDK/
+SDK_Export/

@@ -1,0 +1,645 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Thu Sep 18 14:07:38 2025
+# Process ID: 27868
+# Current directory: D:/ring_oscillator_puf/ring_oscillator_puf.runs/synth_1
+# Command line: vivado.exe -log puf_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source puf_top.tcl
+# Log file: D:/ring_oscillator_puf/ring_oscillator_puf.runs/synth_1/puf_top.vds
+# Journal file: D:/ring_oscillator_puf/ring_oscillator_puf.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source puf_top.tcl -notrace
+Command: synth_design -top puf_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 52340 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 430.137 ; gain = 96.449
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'puf_top' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:17]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_1' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:64]
+INFO: [Synth 8-638] synthesizing module 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:13]
+	Parameter RO_ChainLength bound to: 5 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'Ring_Oscillator' (1#1) [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:13]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_2' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:65]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_3' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:66]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_4' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:67]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_5' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:68]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_6' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:69]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_7' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:70]
+INFO: [Synth 8-3491] module 'Ring_Oscillator' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Ring_Oscillator.vhd:5' bound to instance 'RO_8' of component 'Ring_Oscillator' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:71]
+INFO: [Synth 8-3491] module 'sel_8bit' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:4' bound to instance 'response_8bit' of component 'sel_8bit' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:75]
+INFO: [Synth 8-638] synthesizing module 'sel_8bit' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:10]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2a1' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:25]
+INFO: [Synth 8-638] synthesizing module 'SW2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:13]
+INFO: [Synth 8-256] done synthesizing module 'SW2x2' (2#1) [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:13]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2a2' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:26]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2a3' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:27]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2a4' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:28]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1a1' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:30]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1a2' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:31]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1a3' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:32]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1a4' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:33]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st01' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:35]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st02' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:36]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st03' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:37]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st04' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:38]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2b1' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:40]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2b2' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:41]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2b3' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:42]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st2b4' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:43]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1b1' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:45]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1b2' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:46]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1b3' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:47]
+INFO: [Synth 8-3491] module 'SW2x2' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/sw2x2.vhd:4' bound to instance 'st1b4' of component 'sw2x2' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:48]
+INFO: [Synth 8-256] done synthesizing module 'sel_8bit' (3#1) [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/response_8bit.vhd:10]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV1' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:375]
+INFO: [Synth 8-638] synthesizing module 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:11]
+INFO: [Synth 8-256] done synthesizing module 'Hex2LED' (4#1) [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:11]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV2' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:376]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV3' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:377]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV4' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:378]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV5' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:379]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV6' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:380]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV7' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:381]
+INFO: [Synth 8-3491] module 'Hex2LED' declared at 'D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/Hex2LED.vhd:6' bound to instance 'CONV8' of component 'Hex2LED' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:382]
+INFO: [Synth 8-256] done synthesizing module 'puf_top' (5#1) [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:17]
+WARNING: [Synth 8-3331] design Hex2LED has unconnected port CLK
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 486.715 ; gain = 153.027
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 486.715 ; gain = 153.027
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 486.715 ; gain = 153.027
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/constrs_1/new/puf.xdc]
+CRITICAL WARNING: [Common 17-163] Missing value for option 'objects', please type 'set_property -help' for usage info. [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/constrs_1/new/puf.xdc:65]
+Finished Parsing XDC File [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/constrs_1/new/puf.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/constrs_1/new/puf.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/puf_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/puf_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 830.750 ; gain = 0.000
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 830.801 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 830.801 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 830.801 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:25 ; elapsed = 00:00:30 . Memory (MB): peak = 830.801 ; gain = 497.113
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:25 ; elapsed = 00:00:30 . Memory (MB): peak = 830.801 ; gain = 497.113
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:25 ; elapsed = 00:00:30 . Memory (MB): peak = 830.801 ; gain = 497.113
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-327] inferring latch for variable 'LED_reg' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:315]
+WARNING: [Synth 8-327] inferring latch for variable 'hexval_reg' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:317]
+WARNING: [Synth 8-327] inferring latch for variable 'unique_sig_reg' [D:/ring_oscillator_puf/ring_oscillator_puf.srcs/sources_1/new/puf_top.vhd:146]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:26 ; elapsed = 00:00:31 . Memory (MB): peak = 830.801 ; gain = 497.113
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      6 Bit       Adders := 8     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               20 Bit    Registers := 1     
+	                6 Bit    Registers := 8     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     28 Bit        Muxes := 1     
+	   8 Input      8 Bit        Muxes := 1     
+	   9 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 41    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module puf_top 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      6 Bit       Adders := 8     
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               20 Bit    Registers := 1     
+	                6 Bit    Registers := 8     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     28 Bit        Muxes := 1     
+	   8 Input      8 Bit        Muxes := 1     
+	   9 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module SW2x2 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input      1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\unique_sig_reg[16] )
+INFO: [Synth 8-3886] merging instance 'hexval_reg[28]' (LD) to 'hexval_reg[31]'
+INFO: [Synth 8-3886] merging instance 'hexval_reg[29]' (LD) to 'hexval_reg[31]'
+INFO: [Synth 8-3886] merging instance 'hexval_reg[30]' (LD) to 'hexval_reg[31]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\hexval_reg[31] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\hexval_reg[16] )
+WARNING: [Synth 8-3332] Sequential element (hexval_reg[31]) is unused and will be removed from module puf_top.
+WARNING: [Synth 8-3332] Sequential element (hexval_reg[16]) is unused and will be removed from module puf_top.
+WARNING: [Synth 8-3332] Sequential element (unique_sig_reg[16]) is unused and will be removed from module puf_top.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:31 ; elapsed = 00:00:36 . Memory (MB): peak = 830.801 ; gain = 497.113
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:46 ; elapsed = 00:00:52 . Memory (MB): peak = 830.801 ; gain = 497.113
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+      : i_0/I24[3]
+      : \RO_8/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_8/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_8/RO_Path_Inv_inferred /out[3]
+      : \RO_8/RO_Path_Inv_inferred /in0[3]
+      : i_0/O14[3]
+      : i_0/I24[2]
+      : \RO_8/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_8/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_8/RO_Path_Inv_inferred /out[2]
+      : \RO_8/RO_Path_Inv_inferred /in0[2]
+      : i_0/O14[2]
+      : i_0/I24[1]
+      : \RO_8/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_8/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_8/RO_Path_Inv_inferred /out[1]
+      : \RO_8/RO_Path_Inv_inferred /in0[1]
+      : i_0/O14[1]
+      : i_0/I24[0]
+      : \RO_8/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_8/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_8/RO_Path_Inv_inferred /out[0]
+      : \RO_8/RO_Path_Inv_inferred /in0[0]
+      : i_0/O14[0]
+      : i_0/I24[4]
+      : \RO_8/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_8/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_8/RO_Path_Inv_inferred /out[4]
+      : \RO_8/RO_Path_Inv_inferred /in0[4]
+      : i_0/O14[4]
+      : i_0/I23[3]
+      : \RO_7/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_7/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_7/RO_Path_Inv_inferred /out[3]
+      : \RO_7/RO_Path_Inv_inferred /in0[3]
+      : i_0/O13[3]
+      : i_0/I23[2]
+      : \RO_7/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_7/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_7/RO_Path_Inv_inferred /out[2]
+      : \RO_7/RO_Path_Inv_inferred /in0[2]
+      : i_0/O13[2]
+      : i_0/I23[1]
+      : \RO_7/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_7/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_7/RO_Path_Inv_inferred /out[1]
+      : \RO_7/RO_Path_Inv_inferred /in0[1]
+      : i_0/O13[1]
+      : i_0/I23[0]
+      : \RO_7/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_7/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_7/RO_Path_Inv_inferred /out[0]
+      : \RO_7/RO_Path_Inv_inferred /in0[0]
+      : i_0/O13[0]
+      : i_0/I23[4]
+      : \RO_7/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_7/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_7/RO_Path_Inv_inferred /out[4]
+      : \RO_7/RO_Path_Inv_inferred /in0[4]
+      : i_0/O13[4]
+      : i_0/I22[3]
+      : \RO_6/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_6/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_6/RO_Path_Inv_inferred /out[3]
+      : \RO_6/RO_Path_Inv_inferred /in0[3]
+      : i_0/O12[3]
+      : i_0/I22[2]
+      : \RO_6/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_6/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_6/RO_Path_Inv_inferred /out[2]
+      : \RO_6/RO_Path_Inv_inferred /in0[2]
+      : i_0/O12[2]
+      : i_0/I22[1]
+      : \RO_6/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_6/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_6/RO_Path_Inv_inferred /out[1]
+      : \RO_6/RO_Path_Inv_inferred /in0[1]
+      : i_0/O12[1]
+      : i_0/I22[0]
+      : \RO_6/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_6/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_6/RO_Path_Inv_inferred /out[0]
+      : \RO_6/RO_Path_Inv_inferred /in0[0]
+      : i_0/O12[0]
+      : i_0/I22[4]
+      : \RO_6/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_6/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_6/RO_Path_Inv_inferred /out[4]
+      : \RO_6/RO_Path_Inv_inferred /in0[4]
+      : i_0/O12[4]
+      : i_0/I21[3]
+      : \RO_5/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_5/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_5/RO_Path_Inv_inferred /out[3]
+      : \RO_5/RO_Path_Inv_inferred /in0[3]
+      : i_0/O11[3]
+      : i_0/I21[2]
+      : \RO_5/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_5/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_5/RO_Path_Inv_inferred /out[2]
+      : \RO_5/RO_Path_Inv_inferred /in0[2]
+      : i_0/O11[2]
+      : i_0/I21[1]
+      : \RO_5/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_5/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_5/RO_Path_Inv_inferred /out[1]
+      : \RO_5/RO_Path_Inv_inferred /in0[1]
+      : i_0/O11[1]
+      : i_0/I21[0]
+      : \RO_5/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_5/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_5/RO_Path_Inv_inferred /out[0]
+      : \RO_5/RO_Path_Inv_inferred /in0[0]
+      : i_0/O11[0]
+      : i_0/I21[4]
+      : \RO_5/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_5/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_5/RO_Path_Inv_inferred /out[4]
+      : \RO_5/RO_Path_Inv_inferred /in0[4]
+      : i_0/O11[4]
+      : i_0/I20[3]
+      : \RO_4/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_4/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_4/RO_Path_Inv_inferred /out[3]
+      : \RO_4/RO_Path_Inv_inferred /in0[3]
+      : i_0/O10[3]
+      : i_0/I20[2]
+      : \RO_4/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_4/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_4/RO_Path_Inv_inferred /out[2]
+      : \RO_4/RO_Path_Inv_inferred /in0[2]
+      : i_0/O10[2]
+      : i_0/I20[1]
+      : \RO_4/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_4/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_4/RO_Path_Inv_inferred /out[1]
+      : \RO_4/RO_Path_Inv_inferred /in0[1]
+      : i_0/O10[1]
+      : i_0/I20[0]
+      : \RO_4/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_4/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_4/RO_Path_Inv_inferred /out[0]
+      : \RO_4/RO_Path_Inv_inferred /in0[0]
+      : i_0/O10[0]
+      : i_0/I20[4]
+      : \RO_4/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_4/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_4/RO_Path_Inv_inferred /out[4]
+      : \RO_4/RO_Path_Inv_inferred /in0[4]
+      : i_0/O10[4]
+      : i_0/I19[3]
+      : \RO_3/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_3/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_3/RO_Path_Inv_inferred /out[3]
+      : \RO_3/RO_Path_Inv_inferred /in0[3]
+      : i_0/O9[3]
+      : i_0/I19[2]
+      : \RO_3/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_3/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_3/RO_Path_Inv_inferred /out[2]
+      : \RO_3/RO_Path_Inv_inferred /in0[2]
+      : i_0/O9[2]
+      : i_0/I19[1]
+      : \RO_3/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_3/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_3/RO_Path_Inv_inferred /out[1]
+      : \RO_3/RO_Path_Inv_inferred /in0[1]
+      : i_0/O9[1]
+      : i_0/I19[0]
+      : \RO_3/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_3/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_3/RO_Path_Inv_inferred /out[0]
+      : \RO_3/RO_Path_Inv_inferred /in0[0]
+      : i_0/O9[0]
+      : i_0/I19[4]
+      : \RO_3/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_3/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_3/RO_Path_Inv_inferred /out[4]
+      : \RO_3/RO_Path_Inv_inferred /in0[4]
+      : i_0/O9[4]
+      : i_0/I18[3]
+      : \RO_2/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_2/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_2/RO_Path_Inv_inferred /out[3]
+      : \RO_2/RO_Path_Inv_inferred /in0[3]
+      : i_0/O8[3]
+      : i_0/I18[2]
+      : \RO_2/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_2/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_2/RO_Path_Inv_inferred /out[2]
+      : \RO_2/RO_Path_Inv_inferred /in0[2]
+      : i_0/O8[2]
+      : i_0/I18[1]
+      : \RO_2/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_2/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_2/RO_Path_Inv_inferred /out[1]
+      : \RO_2/RO_Path_Inv_inferred /in0[1]
+      : i_0/O8[1]
+      : i_0/I18[0]
+      : \RO_2/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_2/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_2/RO_Path_Inv_inferred /out[0]
+      : \RO_2/RO_Path_Inv_inferred /in0[0]
+      : i_0/O8[0]
+      : i_0/I18[4]
+      : \RO_2/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_2/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_2/RO_Path_Inv_inferred /out[4]
+      : \RO_2/RO_Path_Inv_inferred /in0[4]
+      : i_0/O8[4]
+      : i_0/out[3]
+      : \RO_1/RO_Path_Inv_inferred__0 /out[3]
+      : \RO_1/RO_Path_Inv_inferred__0 /in0[3]
+      : \RO_1/RO_Path_Inv_inferred /out[3]
+      : \RO_1/RO_Path_Inv_inferred /in0[3]
+      : i_0/RO_Path_Inv_orig[3]
+      : i_0/out[2]
+      : \RO_1/RO_Path_Inv_inferred__0 /out[2]
+      : \RO_1/RO_Path_Inv_inferred__0 /in0[2]
+      : \RO_1/RO_Path_Inv_inferred /out[2]
+      : \RO_1/RO_Path_Inv_inferred /in0[2]
+      : i_0/RO_Path_Inv_orig[2]
+      : i_0/out[1]
+      : \RO_1/RO_Path_Inv_inferred__0 /out[1]
+      : \RO_1/RO_Path_Inv_inferred__0 /in0[1]
+      : \RO_1/RO_Path_Inv_inferred /out[1]
+      : \RO_1/RO_Path_Inv_inferred /in0[1]
+      : i_0/RO_Path_Inv_orig[1]
+      : i_0/out[0]
+      : \RO_1/RO_Path_Inv_inferred__0 /out[0]
+      : \RO_1/RO_Path_Inv_inferred__0 /in0[0]
+      : \RO_1/RO_Path_Inv_inferred /out[0]
+      : \RO_1/RO_Path_Inv_inferred /in0[0]
+      : i_0/RO_Path_Inv_orig[0]
+      : i_0/out[4]
+      : \RO_1/RO_Path_Inv_inferred__0 /out[4]
+      : \RO_1/RO_Path_Inv_inferred__0 /in0[4]
+      : \RO_1/RO_Path_Inv_inferred /out[4]
+      : \RO_1/RO_Path_Inv_inferred /in0[4]
+      : i_0/RO_Path_Inv_orig[4]
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_148' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_168' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_138' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_158' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_143' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_163' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_133' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_0/i_153' with timing assertions on output pin 'O'
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:49 ; elapsed = 00:00:55 . Memory (MB): peak = 880.574 ; gain = 546.887
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_4' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_8' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_2' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_6' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_3' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_7' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_1' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_5' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_5' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_1' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_6' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_2' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_7' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_3' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_8' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_4' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_5' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_1' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_6' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_2' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_7' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_3' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_8' with timing assertions on output pin 'O'
+INFO: [Synth 8-620] skipping inversion-propagation across instance 'i_4' with timing assertions on output pin 'O'
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:50 ; elapsed = 00:00:56 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     2|
+|2     |CARRY4 |     7|
+|3     |LUT1   |    42|
+|4     |LUT2   |    21|
+|5     |LUT3   |    53|
+|6     |LUT4   |    27|
+|7     |LUT5   |    59|
+|8     |LUT6   |    82|
+|9     |MUXF7  |     5|
+|10    |FDRE   |   100|
+|11    |LD     |    43|
+|12    |IBUF   |    14|
+|13    |OBUF   |    32|
++------+-------+------+
+
+Report Instance Areas: 
++------+---------+------------------+------+
+|      |Instance |Module            |Cells |
++------+---------+------------------+------+
+|1     |top      |                  |   487|
+|2     |  RO_1   |Ring_Oscillator   |     9|
+|3     |  RO_2   |Ring_Oscillator_0 |     9|
+|4     |  RO_3   |Ring_Oscillator_1 |     9|
+|5     |  RO_4   |Ring_Oscillator_2 |     9|
+|6     |  RO_5   |Ring_Oscillator_3 |     7|
+|7     |  RO_6   |Ring_Oscillator_4 |     7|
+|8     |  RO_7   |Ring_Oscillator_5 |     8|
+|9     |  RO_8   |Ring_Oscillator_6 |     8|
++------+---------+------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 6 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:32 ; elapsed = 00:00:45 . Memory (MB): peak = 881.594 ; gain = 203.820
+Synthesis Optimization Complete : Time (s): cpu = 00:00:52 ; elapsed = 00:00:58 . Memory (MB): peak = 881.594 ; gain = 547.906
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 55 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 881.594 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 43 instances were transformed.
+  LD => LDCE: 43 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+97 Infos, 7 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:55 ; elapsed = 00:01:02 . Memory (MB): peak = 881.594 ; gain = 560.941
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 881.594 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'D:/ring_oscillator_puf/ring_oscillator_puf.runs/synth_1/puf_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file puf_top_utilization_synth.rpt -pb puf_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Sep 18 14:08:53 2025...
